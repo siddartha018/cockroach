@@ -7,6 +7,8 @@ import decimal
 import sys
 import psycopg2
 
+import utils.transport
+import utils.session
 conn = psycopg2.connect('')
 cur = conn.cursor()
 cur.execute("SELECT 1, 2+{}".format(sys.argv[1]))
